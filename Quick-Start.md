@@ -1,19 +1,19 @@
 Upload image anonymously using ImgurAuthentication.
 
-            try
-            {
-                var auth = new ImgurAuthentication("YOUR_CLIENT", "YOUR_SECRET");
-                var imageEndpoint = new ImageEndpoint(auth);
-                var localImage = System.IO.File.ReadAllBytes(@"D:\Image.jpg");
-                var image = await imageEndpoint.UploadImageBinaryAsync(localImage, null, "Awesome pic!", "Took me weeks to get this shot.");
-            }
-            catch (ImgurException imgurEx)
-            {
-                Console.WriteLine($"An error occurred uploading an image to Imgur. Error: ({imgurEx.Message})");
-            }
+try
+{
+    var auth = new ImgurAuthentication("YOUR_CLIENT", "YOUR_SECRET");
+    var imageEndpoint = new ImageEndpoint(auth);
+    var localImage = System.IO.File.ReadAllBytes(@"D:\Image.jpg");
+    var image = await imageEndpoint.UploadImageBinaryAsync(localImage, null, "Awesome pic!", "Took me weeks to get this shot.");
+}
+catch (ImgurException imgurEx)
+{
+    Console.WriteLine($"An error occurred uploading an image to Imgur. Error: ({imgurEx.Message})");
+}
             catch (Exception ex)
             {
                 Console.WriteLine("An unknown error occurred uploading an image to Imgur.");
                 Debug.Write(ex.Message);
                 throw;
-            }
+}
