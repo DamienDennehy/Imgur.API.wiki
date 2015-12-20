@@ -1,7 +1,9 @@
-Welcome to the Imgur.API wiki! 
+Imgur.API is a .NET implementation of Imgur's v3 API. 
 
-[Read the Docs.](http://imgurapi.readthedocs.org/en/latest/)
+Supports Imgur's free and Mashape's commercial API endpoints.
 
-[![Build status](https://ci.appveyor.com/api/projects/status/mc9e8obnwqync0ub?svg=true)](https://ci.appveyor.com/project/DamienDennehy/imgur-api)
+[![Read the Docs](https://readthedocs.org/projects/imgurapi/badge/?version=latest)](http://imgurapi.readthedocs.org/en/latest/)
 
-[![Documentation Status](https://readthedocs.org/projects/imgurapi/badge/?version=latest)](https://readthedocs.org/projects/imgurapi/?badge=latest)
+[![Build](https://img.shields.io/appveyor/ci/damiendennehy/imgur-api.svg)](https://ci.appveyor.com/project/DamienDennehy/imgur-api)
+
+[![NuGet](https://img.shields.io/nuget/dt/Imgur.API.svg)](https://www.nuget.org/packages/Imgur.API/)
